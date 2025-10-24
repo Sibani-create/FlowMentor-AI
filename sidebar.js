@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
 
   // --- PASTE YOUR KEY HERE (ONLY ONCE) ---
-  const YOUR_API_KEY = "AIzaSyCcsFxbP_Gn3WBy93C8IM9janj6QCLo25Q";
+  const YOUR_API_KEY = "your API KEY HERE";
   // -------------------------------------
 
   const startButton = document.getElementById('start-button');
@@ -183,4 +183,5 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   checkTaskOnLoad();
+
 });
