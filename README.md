@@ -35,7 +35,7 @@ FlowMentor AI provides a full suite of tools to guide a user from idea to deploy
 * **Chrome Context Menus API:** Creates the multi-function right-click menu.
 * **Chrome Scripting API:** Injects scripts to read page content for the "Page-Aware" assistant.
 
-## 🚀 How to Install and Test (For Judges)
+## 🚀 How to Install and Test 
 
 **The application must be loaded locally as an unpacked extension. You must provide your own Google AI API key to test.**
 
